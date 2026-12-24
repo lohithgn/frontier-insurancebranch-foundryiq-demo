@@ -1,0 +1,42 @@
+[
+  {
+    "name": "ks-products",
+    "fileCount": 5,
+    "description": "Contoso Insurance demo product brochures (Secure Term, Wealth Builder ULIP, Child Future Plan, Guaranteed Income Plan) and common policy conditions"
+  },
+  {
+    "name": "ks-funds",
+    "fileCount": 6,
+    "description": "Fund factsheets (October 2026), fund switch and premium redirection rules, market commentary"
+  },
+  {
+    "name": "ks-servicing",
+    "fileCount": 4,
+    "description": "Service SOPs: fund switch, renewal and auto-debit failure, revival, service request TAT matrix"
+  },
+  {
+    "name": "ks-branch-ops",
+    "fileCount": 3,
+    "description": "Indore Vijay Nagar branch daily brief (24 Nov 2026), month-to-date performance, advisor roster"
+  },
+  {
+    "name": "ks-sales-compliance",
+    "fileCount": 4,
+    "description": "Needs analysis guide, sales conduct and mis-selling rules, objection handling playbook, suitability matrix"
+  },
+  {
+    "name": "ks-underwriting",
+    "fileCount": 2,
+    "description": "Underwriting manual extract and medical requirement grid"
+  },
+  {
+    "name": "ks-customers",
+    "fileCount": 5,
+    "description": "Customer Priya Sharma: two policy schedules, proposal PRP-2026-118734, medical report, interaction history"
+  },
+  {
+    "name": "ks-onboarding",
+    "fileCount": 1,
+    "description": "New branch staff and advisor onboarding guide"
+  }
+]

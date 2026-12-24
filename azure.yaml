@@ -1,0 +1,17 @@
+# `azd up` provisions infrastructure. The README documents manual document upload,
+# knowledge-resource setup, and per-agent creation.
+name: contoso-frontier-branch-demo
+
+infra:
+  provider: bicep
+  path: infra
+
+hooks:
+  # Records your public IP so you can upload documents to storage after provisioning.
+  preprovision:
+    windows:
+      shell: pwsh
+      run: azd env set CLIENT_IP_ADDRESS (Invoke-RestMethod https://api.ipify.org)
+    posix:
+      shell: sh
+      run: azd env set CLIENT_IP_ADDRESS "$(curl -fsS https://api.ipify.org)"

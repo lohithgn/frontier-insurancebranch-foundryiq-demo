@@ -1,0 +1,5 @@
+name: contoso-branch-assistant
+description: Helps Contoso Insurance branch managers and service executives run the day, serve walk-in customers and stay within service SOPs.
+knowledge_base: kb-branch-assistant
+connection: conn-kb-branch-assistant   # project connection created by infra/resources.bicep
+# model: <deployment-name>   # optional; defaults to AGENT_DEPLOYMENT from the azd environment

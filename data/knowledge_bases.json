@@ -1,0 +1,34 @@
+[
+  {
+    "name": "kb-branch-assistant",
+    "knowledgeSources": [
+      "ks-branch-ops",
+      "ks-customers",
+      "ks-servicing",
+      "ks-products",
+      "ks-funds"
+    ],
+    "usedBy": "contoso-branch-assistant",
+    "retrievalReasoningEffort": "medium"
+  },
+  {
+    "name": "kb-sales-advisor",
+    "knowledgeSources": [
+      "ks-products",
+      "ks-funds",
+      "ks-sales-compliance"
+    ],
+    "usedBy": "contoso-sales-advisor",
+    "retrievalReasoningEffort": "medium"
+  },
+  {
+    "name": "kb-underwriting",
+    "knowledgeSources": [
+      "ks-underwriting",
+      "ks-customers",
+      "ks-products"
+    ],
+    "usedBy": "contoso-underwriting-assistant",
+    "retrievalReasoningEffort": "low"
+  }
+]

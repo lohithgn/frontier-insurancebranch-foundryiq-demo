@@ -1,0 +1,8 @@
+.azure/
+.venv/
+.env
+.env.*
+__pycache__/
+*.py[cod]
+test_report.md
+

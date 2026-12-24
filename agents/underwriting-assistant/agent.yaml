@@ -1,0 +1,5 @@
+name: contoso-underwriting-assistant
+description: Helps Contoso Insurance underwriters review proposals against the underwriting manual and draft requirement letters.
+knowledge_base: kb-underwriting
+connection: conn-kb-underwriting   # project connection created by infra/resources.bicep
+# model: <deployment-name>   # optional; defaults to AGENT_DEPLOYMENT from the azd environment

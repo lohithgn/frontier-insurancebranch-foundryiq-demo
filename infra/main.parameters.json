@@ -1,0 +1,20 @@
+{
+  "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentParameters.json#",
+  "contentVersion": "1.0.0.0",
+  "parameters": {
+    "projectName": { "value": "${PROJECT_NAME=frntrbrnchdemo}" },
+    "environmentType": { "value": "${ENVIRONMENT_TYPE=dev}" },
+    "environmentName": { "value": "${AZURE_ENV_NAME}" },
+    "location": { "value": "${AZURE_LOCATION}" },
+    "principalId": { "value": "${AZURE_PRINCIPAL_ID}" },
+    "tags": { "value": {} },
+    "policyExemptionTagName": { "value": "${POLICY_EXEMPTION_TAG_NAME=}" },
+    "policyExemptionTagValue": { "value": "${POLICY_EXEMPTION_TAG_VALUE=}" },
+    "clientIpAddress": { "value": "${CLIENT_IP_ADDRESS=}" },
+    "storagePublicAccess": { "value": "${STORAGE_PUBLIC_ACCESS=false}" },
+    "agentModel": { "value": { "name": "gpt-6.2-sol", "version": "2026-11-17", "capacity": 100 } },
+    "knowledgeBaseModel": { "value": { "name": "gpt-6.1-sol", "version": "2026-09-29", "capacity": 100 } },
+    "embeddingModel": { "value": { "name": "text-embedding-3-large", "version": "1", "capacity": 100 } },
+    "searchApiVersion": { "value": "2026-11-01-preview" }
+  }
+}

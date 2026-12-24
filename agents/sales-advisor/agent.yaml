@@ -1,0 +1,5 @@
+name: contoso-sales-advisor
+description: Helps Contoso Insurance advisors recommend suitable products, explain benefits simply and stay compliant.
+knowledge_base: kb-sales-advisor
+connection: conn-kb-sales-advisor   # project connection created by infra/resources.bicep
+# model: <deployment-name>   # optional; defaults to AGENT_DEPLOYMENT from the azd environment
