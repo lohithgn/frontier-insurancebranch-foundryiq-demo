@@ -40,7 +40,8 @@ The setup scripts and agents authenticate with Microsoft Entra ID; no keys or se
 A four-minute narrated walkthrough of the three assistants in action: source-cited answers and
 the points where people make the decision.
 
-▶ **[Watch the demo video (MP4, 4:14)](docs/Contoso_Frontier_Branch_Showcase_Narrated_IN.mp4)**
+▶ **[Watch the demo video (4:14)](https://lohithgn.github.io/frontier-insurancebranch-foundryiq-demo/)** — plays in your browser
+· [download the MP4](docs/Contoso_Frontier_Branch_Showcase_Narrated_IN.mp4)
 
 ## What gets deployed
 
@@ -248,6 +249,7 @@ data/                      knowledge_sources.json, knowledge_bases.json, one doc
 scripts/                   numbered setup steps, shared agent helper, tests
 docs/architecture.svg      architecture diagram shown above
 docs/Contoso_Frontier_Branch_Showcase_Narrated_IN.mp4   narrated demo walkthrough
+docs/index.html            GitHub Pages video player page
 ```
 
 ## Clean up
